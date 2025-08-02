@@ -1,0 +1,13 @@
+# OpenAI API Configuration
+# Set your OpenAI API key as an environment variable:
+# export OPENAI_API_KEY=your_openai_api_key_here
+# or on Windows: set OPENAI_API_KEY=your_openai_api_key_here
+
+# Application Settings
+app.output.directory=your output file location goes here
+app.input.directory=your input file location goes here
+app.max.chunk.size=4000
+app.request.timeout.seconds=30
+
+# Logging Configuration
+logging.level=INFO 
